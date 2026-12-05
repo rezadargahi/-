@@ -1,0 +1,6 @@
+{
+  "name": "افرا پیک",
+  "description": "ارسال هوشمند پیامک انبوه با پشتیبانی از اکسل، مدیریت مخاطبین و گروه‌ها، قالب‌های پیامک متغیر، دو سیم‌کارت و تنظیمات ضد مسدودی",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
